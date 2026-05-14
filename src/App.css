@@ -1,0 +1,78 @@
+.app-root {
+  min-height: 100vh;
+  background: var(--color-background, #0f1418);
+  color: var(--color-on-background, #dee3e8);
+}
+
+.high-scores-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.high-scores-card {
+  background: var(--color-surface-container, #1b2024);
+  border: 1px solid var(--color-outline-variant, #3e484f);
+  border-radius: var(--radius-xl, 0.5rem);
+  padding: 2rem;
+  width: 100%;
+  max-width: 400px;
+}
+
+.high-scores-title {
+  font-family: var(--font-headline-md, Geist), sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 0 1.5rem;
+  text-align: center;
+  color: var(--color-primary, #8ed5ff);
+}
+
+.high-scores-empty {
+  text-align: center;
+  color: var(--color-on-surface-variant, #bdc8d1);
+  margin: 2rem 0;
+}
+
+.high-scores-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.high-scores-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  background: var(--color-surface-container-low, #171c20);
+  border-radius: var(--radius-lg, 0.25rem);
+  font-variant-numeric: tabular-nums;
+}
+
+.high-scores-back {
+  width: 100%;
+  padding: 0.75rem;
+  background: var(--color-primary-container, #38bdf8);
+  color: var(--color-on-primary, #00354a);
+  border: none;
+  border-radius: var(--radius-lg, 0.25rem);
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 150ms ease, opacity 150ms ease;
+}
+
+.high-scores-back:hover {
+  transform: translateY(-1px);
+  opacity: 0.95;
+}
+
+.high-scores-back:focus-visible {
+  outline: 2px solid var(--color-primary, #8ed5ff);
+  outline-offset: 2px;
+}
