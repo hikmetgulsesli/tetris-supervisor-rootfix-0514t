@@ -1,0 +1,2411 @@
+{
+  "generatedAt": "2026-05-14T12:10:19.872Z",
+  "screenCount": 5,
+  "screens": {
+    "218f566ac86c43bd92448542c7dc659f": {
+      "screenId": "218f566ac86c43bd92448542c7dc659f",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "fixed",
+            "top-0",
+            "left-0",
+            "w-full",
+            "z-50",
+            "flex",
+            "justify-between",
+            "items-center",
+            "px-margin-mobile",
+            "md:px-margin-desktop"
+          ],
+          "childCount": 2
+        },
+        {
+          "tag": "nav",
+          "layout": "flex-col",
+          "classes": [
+            "hidden",
+            "md:flex",
+            "flex-col",
+            "fixed",
+            "left-0",
+            "top-touch-target",
+            "h-[calc(100vh-44px)]",
+            "w-board-width-desktop",
+            "py-gutter",
+            "bg-surface-container-low"
+          ],
+          "childCount": 9
+        },
+        {
+          "tag": "main",
+          "layout": "flex-row",
+          "classes": [
+            "flex-grow",
+            "pt-[calc(44px+20px)]",
+            "md:pl-[calc(400px+40px)]",
+            "pb-[calc(64px+20px)]",
+            "md:pb-margin-desktop",
+            "px-margin-mobile",
+            "md:pr-margin-desktop",
+            "max-w-7xl",
+            "mx-auto",
+            "w-full"
+          ],
+          "childCount": 43
+        },
+        {
+          "tag": "nav",
+          "layout": "flex-row",
+          "classes": [
+            "fixed",
+            "bottom-0",
+            "left-0",
+            "w-full",
+            "z-50",
+            "flex",
+            "justify-around",
+            "items-center",
+            "h-16",
+            "px-4"
+          ],
+          "childCount": 0
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "Menu",
+          "classes": [
+            "text-primary",
+            "dark:text-primary",
+            "hover:bg-surface-variant",
+            "dark:hover:bg-surface-variant",
+            "transition-colors",
+            "p-2",
+            "rounded-full",
+            "h-10",
+            "w-10",
+            "flex",
+            "items-center",
+            "justify-center",
+            "active:scale-95",
+            "duration-100"
+          ],
+          "icon": "menu",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Settings",
+          "classes": [
+            "text-on-surface-variant",
+            "dark:text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "dark:hover:bg-surface-variant",
+            "transition-colors",
+            "p-2",
+            "rounded-full",
+            "h-10",
+            "w-10",
+            "flex",
+            "items-center",
+            "justify-center",
+            "active:scale-95",
+            "duration-100"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#",
+          "expectedRoute": "#"
+        },
+        {
+          "kind": "button",
+          "label": "Account",
+          "classes": [
+            "text-on-surface-variant",
+            "dark:text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "dark:hover:bg-surface-variant",
+            "transition-colors",
+            "p-2",
+            "rounded-full",
+            "h-10",
+            "w-10",
+            "flex",
+            "items-center",
+            "justify-center",
+            "active:scale-95",
+            "duration-100"
+          ],
+          "icon": "account_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "UPGRADE PRO",
+          "classes": [
+            "w-full",
+            "border",
+            "border-outline-variant",
+            "text-primary",
+            "font-label-caps",
+            "text-label-caps",
+            "py-3",
+            "rounded",
+            "hover:bg-primary",
+            "hover:text-on-primary",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-2"
+          ],
+          "icon": "workspace_premium",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "close",
+          "classes": [
+            "h-touch-target",
+            "px-8",
+            "border",
+            "border-outline-variant",
+            "text-on-surface",
+            "font-label-caps",
+            "text-label-caps",
+            "rounded",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "gap-2"
+          ],
+          "icon": "close",
+          "action": "dismiss",
+          "expectedBehavior": "close dialog/panel or return to previous state"
+        },
+        {
+          "kind": "button",
+          "label": "person",
+          "classes": [],
+          "icon": "person",
+          "action": "navigate",
+          "expectedRoute": "#",
+          "routeInferred": true,
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "OPERATOR_01 Level 42 Elite",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Game",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": "sports_esports",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Statistics",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": "analytics",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "history",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": "history",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Leaderboards",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": "emoji_events",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Play",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-[10px]",
+            "uppercase",
+            "tracking-wider"
+          ],
+          "icon": "videogame_asset",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Rank",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-[10px]",
+            "uppercase",
+            "tracking-wider"
+          ],
+          "icon": "leaderboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Train",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-[10px]",
+            "uppercase",
+            "tracking-wider"
+          ],
+          "icon": "model_training",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-[10px]",
+            "uppercase",
+            "tracking-wider",
+            "font-bold"
+          ],
+          "icon": "person",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "menu",
+        "settings",
+        "account_circle",
+        "person",
+        "sports_esports",
+        "analytics",
+        "history",
+        "emoji_events",
+        "workspace_premium",
+        "keyboard",
+        "touch_app",
+        "swipe_left",
+        "swipe_down",
+        "swipe_up",
+        "menu_book",
+        "info",
+        "close",
+        "videogame_asset",
+        "leaderboard",
+        "model_training"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "surface-variant": "#303539",
+        "surface-bright": "#343a3e",
+        "primary-fixed": "#c4e7ff",
+        "on-background": "#dee3e8",
+        "surface-container-low": "#171c20",
+        "tertiary": "#ffc176",
+        "on-tertiary-fixed": "#2a1700",
+        "secondary": "#bdc2ff",
+        "surface-container-highest": "#303539",
+        "inverse-surface": "#dee3e8",
+        "on-secondary": "#131e8c",
+        "on-secondary-fixed": "#000767",
+        "on-primary-fixed": "#001e2c",
+        "on-tertiary": "#472a00",
+        "on-tertiary-container": "#613b00",
+        "outline-variant": "#3e484f",
+        "on-surface-variant": "#bdc8d1",
+        "on-primary-container": "#004965",
+        "surface-dim": "#0f1418",
+        "background": "#0f1418",
+        "secondary-fixed": "#e0e0ff",
+        "surface-container-lowest": "#0a0f12",
+        "secondary-fixed-dim": "#bdc2ff",
+        "surface-container": "#1b2024",
+        "on-primary": "#00354a",
+        "inverse-primary": "#00668a",
+        "surface-tint": "#7bd0ff",
+        "on-secondary-fixed-variant": "#2f3aa3",
+        "on-error": "#690005",
+        "tertiary-container": "#f1a02b",
+        "secondary-container": "#2f3aa3",
+        "outline": "#87929a",
+        "error-container": "#93000a",
+        "on-tertiary-fixed-variant": "#653e00",
+        "on-primary-fixed-variant": "#004c69",
+        "tertiary-fixed-dim": "#ffb960",
+        "on-error-container": "#ffdad6",
+        "tertiary-fixed": "#ffddb8",
+        "error": "#ffb4ab",
+        "on-surface": "#dee3e8",
+        "on-secondary-container": "#a8afff",
+        "inverse-on-surface": "#2c3135",
+        "surface": "#0f1418",
+        "primary-container": "#38bdf8",
+        "surface-container-high": "#252b2e",
+        "primary": "#8ed5ff",
+        "primary-fixed-dim": "#7bd0ff",
+        "tetris-i": "#00FFFF",
+        "tetris-j": "#0000FF",
+        "tetris-l": "#FFA500",
+        "tetris-o": "#FFFF00",
+        "tetris-s": "#00FF00",
+        "tetris-t": "#800080",
+        "tetris-z": "#FF0000"
+      },
+      "fonts": [
+        "Geist",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "gridCols": 1,
+        "flexDirection": "col",
+        "gap": "4"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Game",
+          "icon": "sports_esports",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Statistics",
+          "icon": "analytics",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "history",
+          "icon": "history",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Leaderboards",
+          "icon": "emoji_events",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Play",
+          "icon": "videogame_asset",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Rank",
+          "icon": "leaderboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Train",
+          "icon": "model_training",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "icon": "person",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "Menu",
+          "icon": "menu",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Settings",
+          "icon": "settings",
+          "action": "navigate",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "Account",
+          "icon": "account_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "UPGRADE PRO",
+          "icon": "workspace_premium",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "close",
+          "icon": "close",
+          "action": "dismiss",
+          "expectedBehavior": "close dialog/panel or return to previous state"
+        },
+        {
+          "kind": "button",
+          "label": "person",
+          "icon": "person",
+          "action": "navigate",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "OPERATOR_01 Level 42 Elite",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "person",
+          "icon": "person",
+          "active": false
+        },
+        {
+          "kind": "button",
+          "label": "OPERATOR_01 Level 42 Elite",
+          "icon": null,
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Game",
+          "icon": "sports_esports",
+          "route": "#",
+          "active": false
+        },
+        {
+          "kind": "link",
+          "label": "Statistics",
+          "icon": "analytics",
+          "route": "#",
+          "active": false
+        },
+        {
+          "kind": "link",
+          "label": "history",
+          "icon": "history",
+          "route": "#",
+          "active": false
+        },
+        {
+          "kind": "link",
+          "label": "Leaderboards",
+          "icon": "emoji_events",
+          "route": "#",
+          "active": false
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "UPGRADE PRO",
+          "icon": "workspace_premium",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Play",
+          "icon": "videogame_asset",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Rank",
+          "icon": "leaderboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Train",
+          "icon": "model_training",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "icon": "person",
+          "route": "#",
+          "active": true
+        }
+      ],
+      "title": "Controls Help"
+    },
+    "25c40d60232942f585c6d49ba79e0c69": {
+      "screenId": "25c40d60232942f585c6d49ba79e0c69",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "fixed",
+            "top-0",
+            "left-0",
+            "w-full",
+            "z-50",
+            "flex",
+            "justify-between",
+            "items-center",
+            "px-margin-mobile",
+            "md:px-margin-desktop"
+          ],
+          "childCount": 2
+        },
+        {
+          "tag": "nav",
+          "layout": "flex-col",
+          "classes": [
+            "hidden",
+            "md:flex",
+            "flex-col",
+            "fixed",
+            "left-0",
+            "top-[60px]",
+            "h-[calc(100vh-60px)]",
+            "w-64",
+            "py-gutter",
+            "bg-surface-container-low"
+          ],
+          "childCount": 12
+        },
+        {
+          "tag": "main",
+          "layout": "flex-col",
+          "classes": [
+            "flex",
+            "flex-col",
+            "md:flex-row",
+            "items-center",
+            "justify-center",
+            "p-4",
+            "md:p-margin-desktop",
+            "min-h-[calc(100vh-44px)]",
+            "md:min-h-[calc(100vh-60px)]",
+            "gap-6"
+          ],
+          "childCount": 46
+        },
+        {
+          "tag": "nav",
+          "layout": "flex-row",
+          "classes": [
+            "fixed",
+            "bottom-0",
+            "left-0",
+            "w-full",
+            "z-50",
+            "flex",
+            "justify-around",
+            "items-center",
+            "h-16",
+            "px-4"
+          ],
+          "childCount": 0
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "menu",
+          "classes": [
+            "md:hidden",
+            "text-primary",
+            "p-2"
+          ],
+          "icon": "menu",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "settings",
+          "classes": [
+            "p-2",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "rounded"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#",
+          "expectedRoute": "#"
+        },
+        {
+          "kind": "button",
+          "label": "account_circle",
+          "classes": [
+            "p-2",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "rounded",
+            "hidden",
+            "md:block"
+          ],
+          "icon": "account_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "UPGRADE PRO",
+          "classes": [
+            "w-full",
+            "py-2",
+            "border",
+            "border-primary",
+            "text-primary",
+            "hover:bg-primary",
+            "hover:text-on-primary",
+            "transition-colors",
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "rotate_left",
+          "classes": [
+            "flex-1",
+            "h-touch-target",
+            "border",
+            "border-outline-variant",
+            "flex",
+            "items-center",
+            "justify-center",
+            "bg-surface-container-low",
+            "active:bg-surface-variant"
+          ],
+          "icon": "rotate_left",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "arrow_downward",
+          "classes": [
+            "flex-1",
+            "h-touch-target",
+            "border",
+            "border-outline-variant",
+            "flex",
+            "items-center",
+            "justify-center",
+            "bg-surface-container-low",
+            "active:bg-surface-variant"
+          ],
+          "icon": "arrow_downward",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "rotate_right",
+          "classes": [
+            "flex-1",
+            "h-touch-target",
+            "border",
+            "border-outline-variant",
+            "flex",
+            "items-center",
+            "justify-center",
+            "bg-surface-container-low",
+            "active:bg-surface-variant"
+          ],
+          "icon": "rotate_right",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "keyboard_double_arrow_down",
+          "classes": [
+            "flex-1",
+            "h-touch-target",
+            "border",
+            "border-primary",
+            "text-primary",
+            "flex",
+            "items-center",
+            "justify-center",
+            "bg-surface-container-low",
+            "active:bg-primary",
+            "active:text-on-primary"
+          ],
+          "icon": "keyboard_double_arrow_down",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "pause",
+          "classes": [
+            "flex-1",
+            "h-touch-target",
+            "border",
+            "border-outline-variant",
+            "text-on-surface",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center",
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": "pause",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "restart_alt",
+          "classes": [
+            "flex-1",
+            "h-touch-target",
+            "border",
+            "border-outline-variant",
+            "text-on-surface",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center",
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": "restart_alt",
+          "action": "reset",
+          "expectedBehavior": "reset visible value/state, with confirmation if destructive"
+        },
+        {
+          "kind": "button",
+          "label": "person",
+          "classes": [],
+          "icon": "person",
+          "action": "navigate",
+          "expectedRoute": "#",
+          "routeInferred": true,
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "OPERATOR_01",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Level 42 Elite",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Game",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": "sports_esports",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Statistics",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": "analytics",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "history",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": "history",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Leaderboards",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": "emoji_events",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Play",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps",
+            "mt-1"
+          ],
+          "icon": "videogame_asset",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "leaderboard",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps",
+            "mt-1"
+          ],
+          "icon": "leaderboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Training",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps",
+            "mt-1"
+          ],
+          "icon": "model_training",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps",
+            "mt-1"
+          ],
+          "icon": "person",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "menu",
+        "settings",
+        "account_circle",
+        "person",
+        "sports_esports",
+        "analytics",
+        "history",
+        "emoji_events",
+        "rotate_left",
+        "arrow_downward",
+        "rotate_right",
+        "keyboard_double_arrow_down",
+        "pause",
+        "restart_alt",
+        "videogame_asset",
+        "leaderboard",
+        "model_training"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "surface-variant": "#303539",
+        "surface-bright": "#343a3e",
+        "primary-fixed": "#c4e7ff",
+        "on-background": "#dee3e8",
+        "surface-container-low": "#171c20",
+        "tertiary": "#ffc176",
+        "on-tertiary-fixed": "#2a1700",
+        "secondary": "#bdc2ff",
+        "surface-container-highest": "#303539",
+        "inverse-surface": "#dee3e8",
+        "on-secondary": "#131e8c",
+        "on-secondary-fixed": "#000767",
+        "on-primary-fixed": "#001e2c",
+        "on-tertiary": "#472a00",
+        "on-tertiary-container": "#613b00",
+        "outline-variant": "#3e484f",
+        "on-surface-variant": "#bdc8d1",
+        "on-primary-container": "#004965",
+        "surface-dim": "#0f1418",
+        "background": "#0f1418",
+        "secondary-fixed": "#e0e0ff",
+        "surface-container-lowest": "#0a0f12",
+        "secondary-fixed-dim": "#bdc2ff",
+        "surface-container": "#1b2024",
+        "on-primary": "#00354a",
+        "inverse-primary": "#00668a",
+        "surface-tint": "#7bd0ff",
+        "on-secondary-fixed-variant": "#2f3aa3",
+        "on-error": "#690005",
+        "tertiary-container": "#f1a02b",
+        "secondary-container": "#2f3aa3",
+        "outline": "#87929a",
+        "error-container": "#93000a",
+        "on-tertiary-fixed-variant": "#653e00",
+        "on-primary-fixed-variant": "#004c69",
+        "tertiary-fixed-dim": "#ffb960",
+        "on-error-container": "#ffdad6",
+        "tertiary-fixed": "#ffddb8",
+        "error": "#ffb4ab",
+        "on-surface": "#dee3e8",
+        "on-secondary-container": "#a8afff",
+        "inverse-on-surface": "#2c3135",
+        "surface": "#0f1418",
+        "primary-container": "#38bdf8",
+        "surface-container-high": "#252b2e",
+        "primary": "#8ed5ff",
+        "primary-fixed-dim": "#7bd0ff",
+        "tetris-i": "#00FFFF",
+        "tetris-j": "#0000FF",
+        "tetris-l": "#FFA500",
+        "tetris-o": "#FFFF00",
+        "tetris-s": "#00FF00",
+        "tetris-t": "#800080",
+        "tetris-z": "#FF0000"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Geist"
+      ],
+      "layoutHints": {
+        "gridCols": 10,
+        "flexDirection": "col",
+        "gap": "4"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Game",
+          "icon": "sports_esports",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Statistics",
+          "icon": "analytics",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "history",
+          "icon": "history",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Leaderboards",
+          "icon": "emoji_events",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Play",
+          "icon": "videogame_asset",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "leaderboard",
+          "icon": "leaderboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Training",
+          "icon": "model_training",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "icon": "person",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "menu",
+          "icon": "menu",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "settings",
+          "icon": "settings",
+          "action": "navigate",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "account_circle",
+          "icon": "account_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "UPGRADE PRO",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "rotate_left",
+          "icon": "rotate_left",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "arrow_downward",
+          "icon": "arrow_downward",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "rotate_right",
+          "icon": "rotate_right",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "keyboard_double_arrow_down",
+          "icon": "keyboard_double_arrow_down",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "pause",
+          "icon": "pause",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "restart_alt",
+          "icon": "restart_alt",
+          "action": "reset",
+          "expectedBehavior": "reset visible value/state, with confirmation if destructive"
+        },
+        {
+          "kind": "button",
+          "label": "person",
+          "icon": "person",
+          "action": "navigate",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "OPERATOR_01",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Level 42 Elite",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "person",
+          "icon": "person",
+          "active": false
+        },
+        {
+          "kind": "button",
+          "label": "OPERATOR_01",
+          "icon": null,
+          "active": false
+        },
+        {
+          "kind": "button",
+          "label": "Level 42 Elite",
+          "icon": null,
+          "active": false
+        },
+        {
+          "kind": "link",
+          "label": "Game",
+          "icon": "sports_esports",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Statistics",
+          "icon": "analytics",
+          "route": "#",
+          "active": false
+        },
+        {
+          "kind": "link",
+          "label": "history",
+          "icon": "history",
+          "route": "#",
+          "active": false
+        },
+        {
+          "kind": "link",
+          "label": "Leaderboards",
+          "icon": "emoji_events",
+          "route": "#",
+          "active": false
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "active": false
+        },
+        {
+          "kind": "button",
+          "label": "UPGRADE PRO",
+          "icon": null,
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Play",
+          "icon": "videogame_asset",
+          "route": "#",
+          "active": false
+        },
+        {
+          "kind": "link",
+          "label": "leaderboard",
+          "icon": "leaderboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Training",
+          "icon": "model_training",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "icon": "person",
+          "route": "#",
+          "active": true
+        }
+      ],
+      "title": "Game Board"
+    },
+    "2cc974f665de42ff82239a5dc8c9717f": {
+      "screenId": "2cc974f665de42ff82239a5dc8c9717f",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "main",
+          "layout": "flex-col",
+          "classes": [
+            "relative",
+            "z-10",
+            "w-full",
+            "max-w-md",
+            "px-margin-mobile",
+            "md:px-margin-desktop",
+            "flex",
+            "flex-col",
+            "items-center"
+          ],
+          "childCount": 9
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "Play Again",
+          "classes": [
+            "w-full",
+            "h-touch-target",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-2",
+            "border",
+            "border-outline-variant",
+            "bg-transparent",
+            "text-primary",
+            "hover:bg-primary",
+            "hover:text-on-primary",
+            "transition-colors",
+            "font-label-caps",
+            "text-label-caps",
+            "uppercase",
+            "tracking-widest",
+            "group"
+          ],
+          "icon": "replay",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Main",
+          "classes": [
+            "w-full",
+            "h-touch-target",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-2",
+            "border",
+            "border-outline-variant",
+            "bg-transparent",
+            "text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "hover:text-on-surface",
+            "transition-colors",
+            "font-label-caps",
+            "text-label-caps",
+            "uppercase",
+            "tracking-widest"
+          ],
+          "icon": "menu",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [],
+      "navLinks": [],
+      "cards": [],
+      "icons": [
+        "replay",
+        "menu"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "surface-variant": "#303539",
+        "surface-bright": "#343a3e",
+        "primary-fixed": "#c4e7ff",
+        "on-background": "#dee3e8",
+        "surface-container-low": "#171c20",
+        "tertiary": "#ffc176",
+        "on-tertiary-fixed": "#2a1700",
+        "secondary": "#bdc2ff",
+        "surface-container-highest": "#303539",
+        "inverse-surface": "#dee3e8",
+        "on-secondary": "#131e8c",
+        "on-secondary-fixed": "#000767",
+        "on-primary-fixed": "#001e2c",
+        "on-tertiary": "#472a00",
+        "on-tertiary-container": "#613b00",
+        "outline-variant": "#3e484f",
+        "on-surface-variant": "#bdc8d1",
+        "on-primary-container": "#004965",
+        "surface-dim": "#0f1418",
+        "background": "#0f1418",
+        "secondary-fixed": "#e0e0ff",
+        "surface-container-lowest": "#0a0f12",
+        "secondary-fixed-dim": "#bdc2ff",
+        "surface-container": "#1b2024",
+        "on-primary": "#00354a",
+        "inverse-primary": "#00668a",
+        "surface-tint": "#7bd0ff",
+        "on-secondary-fixed-variant": "#2f3aa3",
+        "on-error": "#690005",
+        "tertiary-container": "#f1a02b",
+        "secondary-container": "#2f3aa3",
+        "outline": "#87929a",
+        "error-container": "#93000a",
+        "on-tertiary-fixed-variant": "#653e00",
+        "on-primary-fixed-variant": "#004c69",
+        "tertiary-fixed-dim": "#ffb960",
+        "on-error-container": "#ffdad6",
+        "tertiary-fixed": "#ffddb8",
+        "error": "#ffb4ab",
+        "on-surface": "#dee3e8",
+        "on-secondary-container": "#a8afff",
+        "inverse-on-surface": "#2c3135",
+        "surface": "#0f1418",
+        "primary-container": "#38bdf8",
+        "surface-container-high": "#252b2e",
+        "primary": "#8ed5ff",
+        "primary-fixed-dim": "#7bd0ff",
+        "tetris-i": "#00FFFF",
+        "tetris-j": "#0000FF",
+        "tetris-l": "#FFA500",
+        "tetris-o": "#FFFF00",
+        "tetris-s": "#00FF00",
+        "tetris-t": "#800080",
+        "tetris-z": "#FF0000"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Geist"
+      ],
+      "layoutHints": {
+        "gridCols": 2,
+        "flexDirection": "col",
+        "gap": "6"
+      },
+      "behaviorContract": [
+        {
+          "kind": "button",
+          "label": "Play Again",
+          "icon": "replay",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Main",
+          "icon": "menu",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "tabBar": [],
+      "title": "Game Over"
+    },
+    "2d7f7083dc9b4f31aa2cd77d2613abca": {
+      "screenId": "2d7f7083dc9b4f31aa2cd77d2613abca",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "main",
+          "layout": "flex-col",
+          "classes": [
+            "fixed",
+            "inset-0",
+            "z-50",
+            "flex",
+            "flex-col",
+            "items-center",
+            "justify-center",
+            "bg-background/80",
+            "backdrop-blur-sm",
+            "px-margin-mobile"
+          ],
+          "childCount": 3
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "Resume",
+          "classes": [
+            "w-full",
+            "h-touch-target",
+            "border",
+            "border-primary",
+            "text-primary",
+            "hover:bg-primary",
+            "hover:text-on-primary",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center",
+            "font-label-caps",
+            "text-label-caps",
+            "uppercase",
+            "gap-2",
+            "group"
+          ],
+          "icon": "play_arrow",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Restart",
+          "classes": [
+            "w-full",
+            "h-touch-target",
+            "border",
+            "border-outline-variant",
+            "text-on-background",
+            "hover:border-primary",
+            "hover:text-primary",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center",
+            "font-label-caps",
+            "text-label-caps",
+            "uppercase",
+            "gap-2",
+            "group"
+          ],
+          "icon": "replay",
+          "action": "reset",
+          "expectedBehavior": "reset visible value/state, with confirmation if destructive"
+        },
+        {
+          "kind": "button",
+          "label": "Exit to Menu",
+          "classes": [
+            "w-full",
+            "h-touch-target",
+            "border",
+            "border-outline-variant",
+            "text-on-background",
+            "hover:border-error",
+            "hover:text-error",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center",
+            "font-label-caps",
+            "text-label-caps",
+            "uppercase",
+            "gap-2",
+            "group",
+            "mt-4"
+          ],
+          "icon": "logout",
+          "action": "navigate",
+          "expectedBehavior": "navigate:/logout",
+          "expectedRoute": "/logout",
+          "routeInferred": true
+        }
+      ],
+      "inputs": [],
+      "navLinks": [],
+      "cards": [],
+      "icons": [
+        "pause_circle",
+        "play_arrow",
+        "replay",
+        "logout"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "surface-variant": "#303539",
+        "surface-bright": "#343a3e",
+        "primary-fixed": "#c4e7ff",
+        "on-background": "#dee3e8",
+        "surface-container-low": "#171c20",
+        "tertiary": "#ffc176",
+        "on-tertiary-fixed": "#2a1700",
+        "secondary": "#bdc2ff",
+        "surface-container-highest": "#303539",
+        "inverse-surface": "#dee3e8",
+        "on-secondary": "#131e8c",
+        "on-secondary-fixed": "#000767",
+        "on-primary-fixed": "#001e2c",
+        "on-tertiary": "#472a00",
+        "on-tertiary-container": "#613b00",
+        "outline-variant": "#3e484f",
+        "on-surface-variant": "#bdc8d1",
+        "on-primary-container": "#004965",
+        "surface-dim": "#0f1418",
+        "background": "#0f1418",
+        "secondary-fixed": "#e0e0ff",
+        "surface-container-lowest": "#0a0f12",
+        "secondary-fixed-dim": "#bdc2ff",
+        "surface-container": "#1b2024",
+        "on-primary": "#00354a",
+        "inverse-primary": "#00668a",
+        "surface-tint": "#7bd0ff",
+        "on-secondary-fixed-variant": "#2f3aa3",
+        "on-error": "#690005",
+        "tertiary-container": "#f1a02b",
+        "secondary-container": "#2f3aa3",
+        "outline": "#87929a",
+        "error-container": "#93000a",
+        "on-tertiary-fixed-variant": "#653e00",
+        "on-primary-fixed-variant": "#004c69",
+        "tertiary-fixed-dim": "#ffb960",
+        "on-error-container": "#ffdad6",
+        "tertiary-fixed": "#ffddb8",
+        "error": "#ffb4ab",
+        "on-surface": "#dee3e8",
+        "on-secondary-container": "#a8afff",
+        "inverse-on-surface": "#2c3135",
+        "surface": "#0f1418",
+        "primary-container": "#38bdf8",
+        "surface-container-high": "#252b2e",
+        "primary": "#8ed5ff",
+        "primary-fixed-dim": "#7bd0ff",
+        "tetris-i": "#00FFFF",
+        "tetris-j": "#0000FF",
+        "tetris-l": "#FFA500",
+        "tetris-o": "#FFFF00",
+        "tetris-s": "#00FF00",
+        "tetris-t": "#800080",
+        "tetris-z": "#FF0000"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Geist"
+      ],
+      "layoutHints": {
+        "gridCols": 10,
+        "flexDirection": "col",
+        "gap": "6"
+      },
+      "behaviorContract": [
+        {
+          "kind": "button",
+          "label": "Resume",
+          "icon": "play_arrow",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Restart",
+          "icon": "replay",
+          "action": "reset",
+          "expectedBehavior": "reset visible value/state, with confirmation if destructive"
+        },
+        {
+          "kind": "button",
+          "label": "Exit to Menu",
+          "icon": "logout",
+          "action": "navigate",
+          "route": "/logout",
+          "expectedBehavior": "navigate:/logout"
+        }
+      ],
+      "tabBar": [],
+      "title": "Pause Overlay"
+    },
+    "5f8844088d2e4d1594dfcc101d549429": {
+      "screenId": "5f8844088d2e4d1594dfcc101d549429",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "bg-surface",
+            "dark:bg-surface",
+            "border-b",
+            "border-outline-variant",
+            "fixed",
+            "top-0",
+            "left-0",
+            "w-full",
+            "z-50",
+            "flex"
+          ],
+          "childCount": 2
+        },
+        {
+          "tag": "nav",
+          "layout": "flex-col",
+          "classes": [
+            "bg-surface-container-low",
+            "dark:bg-surface-container-low",
+            "border-r",
+            "border-outline-variant",
+            "hidden",
+            "md:flex",
+            "flex-col",
+            "fixed",
+            "left-0",
+            "top-touch-target"
+          ],
+          "childCount": 5
+        },
+        {
+          "tag": "main",
+          "layout": "flex-row",
+          "classes": [
+            "flex-1",
+            "w-full",
+            "md:pl-[400px]",
+            "pt-touch-target",
+            "pb-16",
+            "md:pb-0",
+            "min-h-screen",
+            "relative",
+            "overflow-hidden",
+            "flex"
+          ],
+          "childCount": 7
+        },
+        {
+          "tag": "nav",
+          "layout": "flex-row",
+          "classes": [
+            "bg-surface-container",
+            "dark:bg-surface-container",
+            "border-t",
+            "border-outline-variant",
+            "fixed",
+            "bottom-0",
+            "left-0",
+            "w-full",
+            "z-50",
+            "flex"
+          ],
+          "childCount": 0
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "menu",
+          "classes": [
+            "md:hidden",
+            "text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "transition-colors",
+            "p-2",
+            "rounded-full",
+            "flex",
+            "items-center",
+            "justify-center"
+          ],
+          "icon": "menu",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "settings",
+          "classes": [
+            "text-on-surface-variant",
+            "dark:text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "dark:hover:bg-surface-variant",
+            "transition-colors",
+            "p-2",
+            "rounded-full",
+            "flex",
+            "items-center",
+            "justify-center"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#",
+          "expectedRoute": "#"
+        },
+        {
+          "kind": "button",
+          "label": "account_circle",
+          "classes": [
+            "text-on-surface-variant",
+            "dark:text-on-surface-variant",
+            "hover:bg-surface-variant",
+            "dark:hover:bg-surface-variant",
+            "transition-colors",
+            "p-2",
+            "rounded-full",
+            "flex",
+            "items-center",
+            "justify-center"
+          ],
+          "icon": "account_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "UPGRADE PRO",
+          "classes": [
+            "w-full",
+            "h-touch-target",
+            "flex",
+            "items-center",
+            "justify-center",
+            "font-label-caps",
+            "text-label-caps",
+            "border",
+            "border-primary",
+            "text-primary",
+            "hover:bg-primary",
+            "hover:text-on-primary",
+            "transition-colors",
+            "rounded"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "New Game",
+          "classes": [
+            "w-full",
+            "h-touch-target",
+            "flex",
+            "items-center",
+            "justify-center",
+            "font-label-caps",
+            "text-label-caps",
+            "border",
+            "border-outline-variant",
+            "bg-transparent",
+            "text-on-surface",
+            "hover:bg-primary",
+            "hover:text-on-primary",
+            "hover:border-primary",
+            "transition-colors",
+            "rounded",
+            "relative",
+            "overflow-hidden",
+            "group"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Continue",
+          "classes": [
+            "w-full",
+            "h-touch-target",
+            "flex",
+            "items-center",
+            "justify-center",
+            "font-label-caps",
+            "text-label-caps",
+            "border",
+            "border-outline-variant",
+            "bg-transparent",
+            "text-on-surface",
+            "hover:bg-primary",
+            "hover:text-on-primary",
+            "hover:border-primary",
+            "transition-colors",
+            "rounded",
+            "relative",
+            "overflow-hidden",
+            "group"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "High Scores",
+          "classes": [
+            "w-full",
+            "h-touch-target",
+            "flex",
+            "items-center",
+            "justify-center",
+            "font-label-caps",
+            "text-label-caps",
+            "border",
+            "border-outline-variant",
+            "bg-transparent",
+            "text-on-surface",
+            "hover:bg-primary",
+            "hover:text-on-primary",
+            "hover:border-primary",
+            "transition-colors",
+            "rounded",
+            "relative",
+            "overflow-hidden",
+            "group"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Controls",
+          "classes": [
+            "w-full",
+            "h-touch-target",
+            "flex",
+            "items-center",
+            "justify-center",
+            "font-label-caps",
+            "text-label-caps",
+            "border",
+            "border-outline-variant",
+            "bg-transparent",
+            "text-on-surface",
+            "hover:bg-primary",
+            "hover:text-on-primary",
+            "hover:border-primary",
+            "transition-colors",
+            "rounded",
+            "relative",
+            "overflow-hidden",
+            "group"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "OPERATOR_01 Level 42 Elite",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "Game",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": "sports_esports",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Statistics",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": "analytics",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "history",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": "history",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Leaderboards",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": "emoji_events",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Play",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps",
+            "mt-1"
+          ],
+          "icon": "videogame_asset",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "leaderboard",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps",
+            "mt-1"
+          ],
+          "icon": "leaderboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Training",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps",
+            "mt-1"
+          ],
+          "icon": "model_training",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "href": "#",
+          "classes": [
+            "font-label-caps",
+            "text-label-caps",
+            "mt-1"
+          ],
+          "icon": "person",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "menu",
+        "settings",
+        "account_circle",
+        "sports_esports",
+        "analytics",
+        "history",
+        "emoji_events",
+        "videogame_asset",
+        "leaderboard",
+        "model_training",
+        "person"
+      ],
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDVf-l0vRn7-eQVqoj-0XUyr0K8cgGtmKI-kSoexUjj3VipnkhvuxeYtDGsBJ-uf4OjvgpgXP4RQnxwh1rL75WDR6ZDVwoIdRooDxH9HAyA60HM5zOyLPEqNAIcViz-EVIQ7DnC35ms8IbPuxfj2U",
+          "alt": "Player Avatar"
+        }
+      ],
+      "cssVars": {},
+      "colorPalette": {
+        "surface-variant": "#303539",
+        "surface-bright": "#343a3e",
+        "primary-fixed": "#c4e7ff",
+        "on-background": "#dee3e8",
+        "surface-container-low": "#171c20",
+        "tertiary": "#ffc176",
+        "on-tertiary-fixed": "#2a1700",
+        "secondary": "#bdc2ff",
+        "surface-container-highest": "#303539",
+        "inverse-surface": "#dee3e8",
+        "on-secondary": "#131e8c",
+        "on-secondary-fixed": "#000767",
+        "on-primary-fixed": "#001e2c",
+        "on-tertiary": "#472a00",
+        "on-tertiary-container": "#613b00",
+        "outline-variant": "#3e484f",
+        "on-surface-variant": "#bdc8d1",
+        "on-primary-container": "#004965",
+        "surface-dim": "#0f1418",
+        "background": "#0f1418",
+        "secondary-fixed": "#e0e0ff",
+        "surface-container-lowest": "#0a0f12",
+        "secondary-fixed-dim": "#bdc2ff",
+        "surface-container": "#1b2024",
+        "on-primary": "#00354a",
+        "inverse-primary": "#00668a",
+        "surface-tint": "#7bd0ff",
+        "on-secondary-fixed-variant": "#2f3aa3",
+        "on-error": "#690005",
+        "tertiary-container": "#f1a02b",
+        "secondary-container": "#2f3aa3",
+        "outline": "#87929a",
+        "error-container": "#93000a",
+        "on-tertiary-fixed-variant": "#653e00",
+        "on-primary-fixed-variant": "#004c69",
+        "tertiary-fixed-dim": "#ffb960",
+        "on-error-container": "#ffdad6",
+        "tertiary-fixed": "#ffddb8",
+        "error": "#ffb4ab",
+        "on-surface": "#dee3e8",
+        "on-secondary-container": "#a8afff",
+        "inverse-on-surface": "#2c3135",
+        "surface": "#0f1418",
+        "primary-container": "#38bdf8",
+        "surface-container-high": "#252b2e",
+        "primary": "#8ed5ff",
+        "primary-fixed-dim": "#7bd0ff",
+        "tetris-i": "#00FFFF",
+        "tetris-j": "#0000FF",
+        "tetris-l": "#FFA500",
+        "tetris-o": "#FFFF00",
+        "tetris-s": "#00FF00",
+        "tetris-t": "#800080",
+        "tetris-z": "#FF0000"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Geist"
+      ],
+      "layoutHints": {
+        "flexDirection": "col",
+        "gap": "2"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "Game",
+          "icon": "sports_esports",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Statistics",
+          "icon": "analytics",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "history",
+          "icon": "history",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Leaderboards",
+          "icon": "emoji_events",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Play",
+          "icon": "videogame_asset",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "leaderboard",
+          "icon": "leaderboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Training",
+          "icon": "model_training",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "icon": "person",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "menu",
+          "icon": "menu",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "settings",
+          "icon": "settings",
+          "action": "navigate",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "account_circle",
+          "icon": "account_circle",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "UPGRADE PRO",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "New Game",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Continue",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "High Scores",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Controls",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "OPERATOR_01 Level 42 Elite",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "OPERATOR_01 Level 42 Elite",
+          "icon": null,
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Game",
+          "icon": "sports_esports",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Statistics",
+          "icon": "analytics",
+          "route": "#",
+          "active": false
+        },
+        {
+          "kind": "link",
+          "label": "history",
+          "icon": "history",
+          "route": "#",
+          "active": false
+        },
+        {
+          "kind": "link",
+          "label": "Leaderboards",
+          "icon": "emoji_events",
+          "route": "#",
+          "active": false
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "active": false
+        },
+        {
+          "kind": "button",
+          "label": "UPGRADE PRO",
+          "icon": null,
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Play",
+          "icon": "videogame_asset",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "leaderboard",
+          "icon": "leaderboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Training",
+          "icon": "model_training",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Profile",
+          "icon": "person",
+          "route": "#",
+          "active": true
+        }
+      ],
+      "title": "Main Menu"
+    }
+  }
+}

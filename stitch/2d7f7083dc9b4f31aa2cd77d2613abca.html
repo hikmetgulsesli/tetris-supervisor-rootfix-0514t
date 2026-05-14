@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pause Overlay - Tetra Precision</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#303539",
+                        "surface-bright": "#343a3e",
+                        "primary-fixed": "#c4e7ff",
+                        "on-background": "#dee3e8",
+                        "surface-container-low": "#171c20",
+                        "tertiary": "#ffc176",
+                        "on-tertiary-fixed": "#2a1700",
+                        "secondary": "#bdc2ff",
+                        "surface-container-highest": "#303539",
+                        "inverse-surface": "#dee3e8",
+                        "on-secondary": "#131e8c",
+                        "on-secondary-fixed": "#000767",
+                        "on-primary-fixed": "#001e2c",
+                        "on-tertiary": "#472a00",
+                        "on-tertiary-container": "#613b00",
+                        "outline-variant": "#3e484f",
+                        "on-surface-variant": "#bdc8d1",
+                        "on-primary-container": "#004965",
+                        "surface-dim": "#0f1418",
+                        "background": "#0f1418",
+                        "secondary-fixed": "#e0e0ff",
+                        "surface-container-lowest": "#0a0f12",
+                        "secondary-fixed-dim": "#bdc2ff",
+                        "surface-container": "#1b2024",
+                        "on-primary": "#00354a",
+                        "inverse-primary": "#00668a",
+                        "surface-tint": "#7bd0ff",
+                        "on-secondary-fixed-variant": "#2f3aa3",
+                        "on-error": "#690005",
+                        "tertiary-container": "#f1a02b",
+                        "secondary-container": "#2f3aa3",
+                        "outline": "#87929a",
+                        "error-container": "#93000a",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "on-primary-fixed-variant": "#004c69",
+                        "tertiary-fixed-dim": "#ffb960",
+                        "on-error-container": "#ffdad6",
+                        "tertiary-fixed": "#ffddb8",
+                        "error": "#ffb4ab",
+                        "on-surface": "#dee3e8",
+                        "on-secondary-container": "#a8afff",
+                        "inverse-on-surface": "#2c3135",
+                        "surface": "#0f1418",
+                        "primary-container": "#38bdf8",
+                        "surface-container-high": "#252b2e",
+                        "primary": "#8ed5ff",
+                        "primary-fixed-dim": "#7bd0ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "touch-target": "44px",
+                        "margin-mobile": "20px",
+                        "board-width-desktop": "400px",
+                        "gutter": "16px",
+                        "grid-unit": "4px",
+                        "margin-desktop": "40px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Geist"],
+                        "label-caps": ["Geist"],
+                        "display-score": ["Geist"],
+                        "headline-lg-mobile": ["Geist"],
+                        "headline-md": ["Geist"],
+                        "headline-lg": ["Geist"],
+                        "body-md": ["Geist"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "display-score": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Geist', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 1; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen w-full overflow-hidden flex justify-center items-center relative">
+<!-- Dimmed Background Game State -->
+<div class="absolute inset-0 w-full h-full flex justify-center items-center opacity-20 pointer-events-none">
+<!-- Sidebar Left (Desktop) -->
+<div class="hidden md:flex flex-col gap-6 mr-8 w-32">
+<div class="bg-surface-container-low border-t border-primary p-4 h-32 flex flex-col items-center justify-center">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase mb-2">Hold</span>
+<!-- Placeholder for held piece -->
+<div class="w-16 h-16 border border-outline-variant border-dashed"></div>
+</div>
+<div class="bg-surface-container-low border-t border-primary p-4 flex flex-col items-start gap-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Score</span>
+<span class="font-headline-md text-headline-md text-primary">42,050</span>
+</div>
+</div>
+<!-- Central Game Board -->
+<div class="w-[300px] md:w-board-width-desktop h-[600px] md:h-[800px] border border-outline-variant bg-surface relative grid grid-cols-10 grid-rows-20 gap-px p-1">
+<!-- Simulated grid lines and active pieces would go here -->
+<div class="absolute bottom-0 left-0 w-full h-1/4 bg-surface-variant opacity-50"></div>
+<div class="absolute bottom-1/4 left-1/4 w-1/2 h-8 bg-primary opacity-40 blur-[12px]"></div>
+</div>
+<!-- Sidebar Right (Desktop) -->
+<div class="hidden md:flex flex-col gap-6 ml-8 w-32">
+<div class="bg-surface-container-low border-t border-primary p-4 h-64 flex flex-col items-center justify-start gap-4">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase mb-2">Next</span>
+<div class="w-16 h-16 border border-outline-variant border-dashed"></div>
+<div class="w-12 h-12 border border-outline-variant border-dashed opacity-50"></div>
+</div>
+</div>
+</div>
+<!-- Active Pause Overlay -->
+<main class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-background/80 backdrop-blur-sm px-margin-mobile">
+<div class="flex flex-col items-center w-full max-w-sm">
+<!-- Pause Header -->
+<div class="mb-12 flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-primary text-6xl mb-4" data-icon="pause_circle">pause_circle</span>
+<h1 class="font-display-score text-display-score text-primary uppercase tracking-widest text-center">PAUSED</h1>
+<p class="font-body-md text-body-md text-on-surface-variant text-center">Take a breath. Precision awaits.</p>
+</div>
+<!-- Action Buttons -->
+<div class="flex flex-col w-full gap-gutter">
+<button class="w-full h-touch-target border border-primary text-primary hover:bg-primary hover:text-on-primary transition-colors flex items-center justify-center font-label-caps text-label-caps uppercase gap-2 group">
+<span class="material-symbols-outlined text-xl group-hover:text-on-primary transition-colors" data-icon="play_arrow">play_arrow</span>
+                    Resume
+                </button>
+<button class="w-full h-touch-target border border-outline-variant text-on-background hover:border-primary hover:text-primary transition-colors flex items-center justify-center font-label-caps text-label-caps uppercase gap-2 group">
+<span class="material-symbols-outlined text-xl" data-icon="replay">replay</span>
+                    Restart
+                </button>
+<button class="w-full h-touch-target border border-outline-variant text-on-background hover:border-error hover:text-error transition-colors flex items-center justify-center font-label-caps text-label-caps uppercase gap-2 group mt-4">
+<span class="material-symbols-outlined text-xl" data-icon="logout">logout</span>
+                    Exit to Menu
+                </button>
+</div>
+</div>
+</main>
+</body></html>

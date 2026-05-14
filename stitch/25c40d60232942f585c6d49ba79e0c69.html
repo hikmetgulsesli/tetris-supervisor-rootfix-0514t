@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Tetra Precision - Play</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#303539",
+                        "surface-bright": "#343a3e",
+                        "primary-fixed": "#c4e7ff",
+                        "on-background": "#dee3e8",
+                        "surface-container-low": "#171c20",
+                        "tertiary": "#ffc176",
+                        "on-tertiary-fixed": "#2a1700",
+                        "secondary": "#bdc2ff",
+                        "surface-container-highest": "#303539",
+                        "inverse-surface": "#dee3e8",
+                        "on-secondary": "#131e8c",
+                        "on-secondary-fixed": "#000767",
+                        "on-primary-fixed": "#001e2c",
+                        "on-tertiary": "#472a00",
+                        "on-tertiary-container": "#613b00",
+                        "outline-variant": "#3e484f",
+                        "on-surface-variant": "#bdc8d1",
+                        "on-primary-container": "#004965",
+                        "surface-dim": "#0f1418",
+                        "background": "#0f1418",
+                        "secondary-fixed": "#e0e0ff",
+                        "surface-container-lowest": "#0a0f12",
+                        "secondary-fixed-dim": "#bdc2ff",
+                        "surface-container": "#1b2024",
+                        "on-primary": "#00354a",
+                        "inverse-primary": "#00668a",
+                        "surface-tint": "#7bd0ff",
+                        "on-secondary-fixed-variant": "#2f3aa3",
+                        "on-error": "#690005",
+                        "tertiary-container": "#f1a02b",
+                        "secondary-container": "#2f3aa3",
+                        "outline": "#87929a",
+                        "error-container": "#93000a",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "on-primary-fixed-variant": "#004c69",
+                        "tertiary-fixed-dim": "#ffb960",
+                        "on-error-container": "#ffdad6",
+                        "tertiary-fixed": "#ffddb8",
+                        "error": "#ffb4ab",
+                        "on-surface": "#dee3e8",
+                        "on-secondary-container": "#a8afff",
+                        "inverse-on-surface": "#2c3135",
+                        "surface": "#0f1418",
+                        "primary-container": "#38bdf8",
+                        "surface-container-high": "#252b2e",
+                        "primary": "#8ed5ff",
+                        "primary-fixed-dim": "#7bd0ff",
+                        // Custom tetrimino colors based on standard
+                        "tetris-i": "#00FFFF",
+                        "tetris-j": "#0000FF",
+                        "tetris-l": "#FFA500",
+                        "tetris-o": "#FFFF00",
+                        "tetris-s": "#00FF00",
+                        "tetris-t": "#800080",
+                        "tetris-z": "#FF0000",
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "touch-target": "44px",
+                        "margin-mobile": "20px",
+                        "board-width-desktop": "400px",
+                        "gutter": "16px",
+                        "grid-unit": "4px",
+                        "margin-desktop": "40px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Geist"],
+                        "label-caps": ["Geist"],
+                        "display-score": ["Geist"],
+                        "headline-lg-mobile": ["Geist"],
+                        "headline-md": ["Geist"],
+                        "headline-lg": ["Geist"],
+                        "body-md": ["Geist"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "display-score": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom styles that cannot be fully expressed via tailwind config easily */
+        .tetromino-block {
+            box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+            background-image: linear-gradient(180deg, rgba(255,255,255,0.15) 0%, rgba(0,0,0,0) 100%);
+        }
+        .tetromino-glow-o { box-shadow: 0 0 12px 0 rgba(255, 255, 0, 0.4); }
+        .tetromino-glow-l { box-shadow: 0 0 12px 0 rgba(255, 165, 0, 0.4); }
+        .tetromino-glow-t { box-shadow: 0 0 12px 0 rgba(128, 0, 128, 0.4); }
+        .tetromino-ghost-o {
+            background-color: rgba(255, 255, 0, 0.1);
+            border: 1px dashed rgba(255, 255, 0, 1);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen font-body-md text-body-md overflow-x-hidden md:pl-64 pt-touch-target md:pt-[60px] pb-16 md:pb-0">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop h-touch-target md:h-[60px] bg-surface border-b border-outline-variant">
+<div class="flex items-center gap-4">
+<button class="md:hidden text-primary p-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">menu</span>
+</button>
+<span class="font-headline-md text-headline-md font-bold tracking-tighter text-primary">TETRA PRECISION</span>
+</div>
+<div class="flex items-center gap-2 text-primary">
+<button class="p-2 hover:bg-surface-variant transition-colors rounded">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">settings</span>
+</button>
+<button class="p-2 hover:bg-surface-variant transition-colors rounded hidden md:block">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">account_circle</span>
+</button>
+</div>
+</header>
+<!-- SideNavBar (Desktop) -->
+<nav class="hidden md:flex flex-col fixed left-0 top-[60px] h-[calc(100vh-60px)] w-64 py-gutter bg-surface-container-low border-r border-outline-variant z-40">
+<div class="px-6 pb-6 border-b border-outline-variant mb-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded bg-surface-variant flex items-center justify-center border border-outline">
+<span class="material-symbols-outlined text-on-surface-variant">person</span>
+</div>
+<div>
+<div class="font-label-caps text-label-caps text-on-surface">OPERATOR_01</div>
+<div class="text-xs text-on-surface-variant">Level 42 Elite</div>
+</div>
+</div>
+</div>
+<ul class="flex flex-col gap-1 w-full flex-grow">
+<li>
+<a class="flex items-center gap-3 py-3 text-primary border-l-2 border-primary bg-surface-bright pl-4 transition-transform translate-x-1" href="#">
+<span class="material-symbols-outlined">sports_esports</span>
+<span class="font-label-caps text-label-caps">Game</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 py-3 text-on-surface-variant pl-4 hover:bg-surface-variant hover:text-on-surface transition-all" href="#">
+<span class="material-symbols-outlined">analytics</span>
+<span class="font-label-caps text-label-caps">Statistics</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 py-3 text-on-surface-variant pl-4 hover:bg-surface-variant hover:text-on-surface transition-all" href="#">
+<span class="material-symbols-outlined">history</span>
+<span class="font-label-caps text-label-caps">History</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 py-3 text-on-surface-variant pl-4 hover:bg-surface-variant hover:text-on-surface transition-all" href="#">
+<span class="material-symbols-outlined">emoji_events</span>
+<span class="font-label-caps text-label-caps">Leaderboards</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-3 py-3 text-on-surface-variant pl-4 hover:bg-surface-variant hover:text-on-surface transition-all" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-caps text-label-caps">Settings</span>
+</a>
+</li>
+</ul>
+<div class="px-4 mt-auto">
+<button class="w-full py-2 border border-primary text-primary hover:bg-primary hover:text-on-primary transition-colors font-label-caps text-label-caps">
+                UPGRADE PRO
+            </button>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex flex-col md:flex-row items-center justify-center p-4 md:p-margin-desktop min-h-[calc(100vh-44px)] md:min-h-[calc(100vh-60px)] gap-6 md:gap-gutter max-w-7xl mx-auto">
+<!-- Left Panel: Stats (Desktop) / Top Panel (Mobile) -->
+<div class="flex flex-row md:flex-col gap-4 w-full md:w-48 order-2 md:order-1 justify-between md:justify-start">
+<div class="bg-surface p-4 border-t-2 border-primary w-full shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] border-l border-r border-b border-outline-variant">
+<h2 class="font-label-caps text-label-caps text-on-surface-variant mb-1">SCORE</h2>
+<div class="font-display-score text-display-score text-on-surface">14,200</div>
+</div>
+<div class="flex flex-row md:flex-col gap-4 w-full">
+<div class="bg-surface p-4 w-full border border-outline-variant">
+<h2 class="font-label-caps text-label-caps text-on-surface-variant mb-1">LEVEL</h2>
+<div class="text-2xl font-bold text-on-surface">8</div>
+</div>
+<div class="bg-surface p-4 w-full border border-outline-variant">
+<h2 class="font-label-caps text-label-caps text-on-surface-variant mb-1">LINES</h2>
+<div class="text-2xl font-bold text-on-surface">42</div>
+</div>
+</div>
+</div>
+<!-- Center: Game Board -->
+<div class="order-1 md:order-2 flex flex-col items-center">
+<div class="relative bg-surface border border-outline-variant w-full max-w-[300px] md:max-w-none md:w-board-width-desktop aspect-[1/2] p-1 flex justify-center items-center shadow-[inset_0_0_20px_rgba(0,0,0,0.5)]">
+<!-- The Grid (10x20) -->
+<div class="grid grid-cols-10 grid-rows-20 w-full h-full gap-px bg-surface-variant/30">
+<!-- Row 19 (settled blocks example) -->
+<div class="col-start-1 row-start-[20] bg-tetris-j tetromino-block w-full h-full"></div>
+<div class="col-start-2 row-start-[20] bg-tetris-j tetromino-block w-full h-full"></div>
+<div class="col-start-3 row-start-[20] bg-tetris-j tetromino-block w-full h-full"></div>
+<div class="col-start-4 row-start-[20] bg-tetris-z tetromino-block w-full h-full"></div>
+<div class="col-start-5 row-start-[20] bg-tetris-z tetromino-block w-full h-full"></div>
+<div class="col-start-8 row-start-[20] bg-tetris-s tetromino-block w-full h-full"></div>
+<div class="col-start-9 row-start-[20] bg-tetris-s tetromino-block w-full h-full"></div>
+<div class="col-start-3 row-start-[19] bg-tetris-j tetromino-block w-full h-full"></div>
+<div class="col-start-5 row-start-[19] bg-tetris-z tetromino-block w-full h-full"></div>
+<div class="col-start-6 row-start-[19] bg-tetris-z tetromino-block w-full h-full"></div>
+<div class="col-start-9 row-start-[19] bg-tetris-s tetromino-block w-full h-full"></div>
+<div class="col-start-10 row-start-[19] bg-tetris-s tetromino-block w-full h-full"></div>
+<!-- Ghost Piece (O block at bottom) -->
+<div class="col-start-6 row-start-[20] tetromino-ghost-o w-full h-full"></div>
+<div class="col-start-7 row-start-[20] tetromino-ghost-o w-full h-full"></div>
+<div class="col-start-6 row-start-[19] tetromino-ghost-o w-full h-full"></div>
+<div class="col-start-7 row-start-[19] tetromino-ghost-o w-full h-full"></div>
+<!-- Active Falling Piece (O block) -->
+<div class="col-start-6 row-start-[10] bg-tetris-o tetromino-block tetromino-glow-o w-full h-full z-10"></div>
+<div class="col-start-7 row-start-[10] bg-tetris-o tetromino-block tetromino-glow-o w-full h-full z-10"></div>
+<div class="col-start-6 row-start-[9] bg-tetris-o tetromino-block tetromino-glow-o w-full h-full z-10"></div>
+<div class="col-start-7 row-start-[9] bg-tetris-o tetromino-block tetromino-glow-o w-full h-full z-10"></div>
+</div>
+</div>
+<!-- Mobile Controls (Visible only on small screens) -->
+<div class="flex md:hidden w-full max-w-[300px] justify-between mt-4 gap-2">
+<button class="flex-1 h-touch-target border border-outline-variant flex items-center justify-center bg-surface-container-low active:bg-surface-variant">
+<span class="material-symbols-outlined">rotate_left</span>
+</button>
+<button class="flex-1 h-touch-target border border-outline-variant flex items-center justify-center bg-surface-container-low active:bg-surface-variant">
+<span class="material-symbols-outlined">arrow_downward</span>
+</button>
+<button class="flex-1 h-touch-target border border-outline-variant flex items-center justify-center bg-surface-container-low active:bg-surface-variant">
+<span class="material-symbols-outlined">rotate_right</span>
+</button>
+<button class="flex-1 h-touch-target border border-primary text-primary flex items-center justify-center bg-surface-container-low active:bg-primary active:text-on-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">keyboard_double_arrow_down</span>
+</button>
+</div>
+</div>
+<!-- Right Panel: Next/Hold & Actions -->
+<div class="flex flex-col gap-6 w-full md:w-48 order-3">
+<div class="bg-surface p-4 border border-outline-variant flex flex-col items-center">
+<h2 class="font-label-caps text-label-caps text-on-surface-variant w-full text-left mb-4 border-b border-outline-variant pb-2">NEXT</h2>
+<div class="w-24 h-24 grid grid-cols-4 grid-rows-4 gap-px">
+<!-- T Block Next -->
+<div class="col-start-2 row-start-2 bg-tetris-t tetromino-block w-full h-full"></div>
+<div class="col-start-3 row-start-2 bg-tetris-t tetromino-block w-full h-full"></div>
+<div class="col-start-4 row-start-2 bg-tetris-t tetromino-block w-full h-full"></div>
+<div class="col-start-3 row-start-3 bg-tetris-t tetromino-block w-full h-full"></div>
+</div>
+</div>
+<div class="bg-surface p-4 border border-outline-variant flex flex-col items-center">
+<h2 class="font-label-caps text-label-caps text-on-surface-variant w-full text-left mb-4 border-b border-outline-variant pb-2">HOLD</h2>
+<div class="w-24 h-24 grid grid-cols-4 grid-rows-4 gap-px opacity-75 grayscale">
+<!-- L Block Hold (grayed out) -->
+<div class="col-start-2 row-start-2 bg-tetris-l tetromino-block w-full h-full"></div>
+<div class="col-start-2 row-start-3 bg-tetris-l tetromino-block w-full h-full"></div>
+<div class="col-start-2 row-start-4 bg-tetris-l tetromino-block w-full h-full"></div>
+<div class="col-start-3 row-start-4 bg-tetris-l tetromino-block w-full h-full"></div>
+</div>
+</div>
+<div class="flex gap-2 w-full mt-auto">
+<button class="flex-1 h-touch-target border border-outline-variant text-on-surface hover:bg-surface-variant transition-colors flex items-center justify-center font-label-caps text-label-caps">
+<span class="material-symbols-outlined mr-1">pause</span> PAUSE
+                </button>
+<button class="flex-1 h-touch-target border border-outline-variant text-on-surface hover:bg-surface-variant transition-colors flex items-center justify-center font-label-caps text-label-caps">
+<span class="material-symbols-outlined mr-1">restart_alt</span>
+</button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-16 px-4 md:hidden bg-surface-container border-t border-outline-variant">
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1" href="#">
+<span class="material-symbols-outlined">videogame_asset</span>
+<span class="font-label-caps text-label-caps mt-1">Play</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined">leaderboard</span>
+<span class="font-label-caps text-label-caps mt-1">Leaderboard</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined">model_training</span>
+<span class="font-label-caps text-label-caps mt-1">Training</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-caps text-label-caps mt-1">Profile</span>
+</a>
+</nav>
+</body></html>
