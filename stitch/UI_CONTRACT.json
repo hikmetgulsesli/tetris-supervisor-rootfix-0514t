@@ -1,0 +1,684 @@
+[
+  {
+    "screenId": "5f8844088d2e4d1594dfcc101d549429",
+    "screenTitle": "Main Menu",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Game",
+        "href": "#",
+        "line": 195
+      },
+      {
+        "type": "link",
+        "label": "Statistics",
+        "href": "#",
+        "line": 199
+      },
+      {
+        "type": "link",
+        "label": "history",
+        "href": "#",
+        "line": 203
+      },
+      {
+        "type": "link",
+        "label": "Leaderboards",
+        "href": "#",
+        "line": 207
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 211
+      },
+      {
+        "type": "link",
+        "label": "Play",
+        "href": "#",
+        "line": 255
+      },
+      {
+        "type": "link",
+        "label": "leaderboard",
+        "href": "#",
+        "line": 259
+      },
+      {
+        "type": "link",
+        "label": "Training",
+        "href": "#",
+        "line": 263
+      },
+      {
+        "type": "link",
+        "label": "Profile",
+        "href": "#",
+        "line": 267
+      },
+      {
+        "type": "button",
+        "label": "menu",
+        "line": 169
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 175
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 178
+      },
+      {
+        "type": "button",
+        "label": "UPGRADE PRO",
+        "line": 217
+      },
+      {
+        "type": "button",
+        "label": "New Game",
+        "line": 237
+      },
+      {
+        "type": "button",
+        "label": "Continue",
+        "line": 241
+      },
+      {
+        "type": "button",
+        "label": "High Scores",
+        "line": 244
+      },
+      {
+        "type": "button",
+        "label": "Controls",
+        "line": 247
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Game",
+        "href": "#",
+        "line": 195
+      },
+      {
+        "type": "link",
+        "label": "Statistics",
+        "href": "#",
+        "line": 199
+      },
+      {
+        "type": "link",
+        "label": "history",
+        "href": "#",
+        "line": 203
+      },
+      {
+        "type": "link",
+        "label": "Leaderboards",
+        "href": "#",
+        "line": 207
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 211
+      },
+      {
+        "type": "link",
+        "label": "Play",
+        "href": "#",
+        "line": 255
+      },
+      {
+        "type": "link",
+        "label": "leaderboard",
+        "href": "#",
+        "line": 259
+      },
+      {
+        "type": "link",
+        "label": "Training",
+        "href": "#",
+        "line": 263
+      },
+      {
+        "type": "link",
+        "label": "Profile",
+        "href": "#",
+        "line": 267
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "menu",
+        "line": 169
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 175
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 178
+      },
+      {
+        "type": "button",
+        "label": "UPGRADE PRO",
+        "line": 217
+      },
+      {
+        "type": "button",
+        "label": "New Game",
+        "line": 237
+      },
+      {
+        "type": "button",
+        "label": "Continue",
+        "line": 241
+      },
+      {
+        "type": "button",
+        "label": "High Scores",
+        "line": 244
+      },
+      {
+        "type": "button",
+        "label": "Controls",
+        "line": 247
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 17,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "2cc974f665de42ff82239a5dc8c9717f",
+    "screenTitle": "Game Over",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "button",
+        "label": "Play Again",
+        "line": 146
+      },
+      {
+        "type": "button",
+        "label": "Main",
+        "line": 151
+      }
+    ],
+    "navigation": [],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "Play Again",
+        "line": 146
+      },
+      {
+        "type": "button",
+        "label": "Main",
+        "line": 151
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 2,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "2d7f7083dc9b4f31aa2cd77d2613abca",
+    "screenTitle": "Pause Overlay",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "button",
+        "label": "Resume",
+        "line": 147
+      },
+      {
+        "type": "button",
+        "label": "Restart",
+        "line": 151
+      },
+      {
+        "type": "button",
+        "label": "Exit to Menu",
+        "line": 155
+      }
+    ],
+    "navigation": [],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "Resume",
+        "line": 147
+      },
+      {
+        "type": "button",
+        "label": "Restart",
+        "line": 151
+      },
+      {
+        "type": "button",
+        "label": "Exit to Menu",
+        "line": 155
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 3,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "25c40d60232942f585c6d49ba79e0c69",
+    "screenTitle": "Game Board",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Game",
+        "href": "#",
+        "line": 159
+      },
+      {
+        "type": "link",
+        "label": "Statistics",
+        "href": "#",
+        "line": 165
+      },
+      {
+        "type": "link",
+        "label": "history",
+        "href": "#",
+        "line": 171
+      },
+      {
+        "type": "link",
+        "label": "Leaderboards",
+        "href": "#",
+        "line": 177
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 183
+      },
+      {
+        "type": "link",
+        "label": "Play",
+        "href": "#",
+        "line": 294
+      },
+      {
+        "type": "link",
+        "label": "leaderboard",
+        "href": "#",
+        "line": 298
+      },
+      {
+        "type": "link",
+        "label": "Training",
+        "href": "#",
+        "line": 302
+      },
+      {
+        "type": "link",
+        "label": "Profile",
+        "href": "#",
+        "line": 306
+      },
+      {
+        "type": "button",
+        "label": "menu",
+        "line": 130
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 136
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 139
+      },
+      {
+        "type": "button",
+        "label": "UPGRADE PRO",
+        "line": 190
+      },
+      {
+        "type": "button",
+        "label": "rotate_left",
+        "line": 246
+      },
+      {
+        "type": "button",
+        "label": "arrow_downward",
+        "line": 249
+      },
+      {
+        "type": "button",
+        "label": "rotate_right",
+        "line": 252
+      },
+      {
+        "type": "button",
+        "label": "keyboard_double_arrow_down",
+        "line": 255
+      },
+      {
+        "type": "button",
+        "label": "pause",
+        "line": 283
+      },
+      {
+        "type": "button",
+        "label": "restart_alt",
+        "line": 286
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Game",
+        "href": "#",
+        "line": 159
+      },
+      {
+        "type": "link",
+        "label": "Statistics",
+        "href": "#",
+        "line": 165
+      },
+      {
+        "type": "link",
+        "label": "history",
+        "href": "#",
+        "line": 171
+      },
+      {
+        "type": "link",
+        "label": "Leaderboards",
+        "href": "#",
+        "line": 177
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 183
+      },
+      {
+        "type": "link",
+        "label": "Play",
+        "href": "#",
+        "line": 294
+      },
+      {
+        "type": "link",
+        "label": "leaderboard",
+        "href": "#",
+        "line": 298
+      },
+      {
+        "type": "link",
+        "label": "Training",
+        "href": "#",
+        "line": 302
+      },
+      {
+        "type": "link",
+        "label": "Profile",
+        "href": "#",
+        "line": 306
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "menu",
+        "line": 130
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 136
+      },
+      {
+        "type": "button",
+        "label": "account_circle",
+        "line": 139
+      },
+      {
+        "type": "button",
+        "label": "UPGRADE PRO",
+        "line": 190
+      },
+      {
+        "type": "button",
+        "label": "rotate_left",
+        "line": 246
+      },
+      {
+        "type": "button",
+        "label": "arrow_downward",
+        "line": 249
+      },
+      {
+        "type": "button",
+        "label": "rotate_right",
+        "line": 252
+      },
+      {
+        "type": "button",
+        "label": "keyboard_double_arrow_down",
+        "line": 255
+      },
+      {
+        "type": "button",
+        "label": "pause",
+        "line": 283
+      },
+      {
+        "type": "button",
+        "label": "restart_alt",
+        "line": 286
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 19,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "218f566ac86c43bd92448542c7dc659f",
+    "screenTitle": "Controls Help",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "Game",
+        "href": "#",
+        "line": 133
+      },
+      {
+        "type": "link",
+        "label": "Statistics",
+        "href": "#",
+        "line": 139
+      },
+      {
+        "type": "link",
+        "label": "history",
+        "href": "#",
+        "line": 145
+      },
+      {
+        "type": "link",
+        "label": "Leaderboards",
+        "href": "#",
+        "line": 151
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 157
+      },
+      {
+        "type": "link",
+        "label": "Play",
+        "href": "#",
+        "line": 334
+      },
+      {
+        "type": "link",
+        "label": "Rank",
+        "href": "#",
+        "line": 338
+      },
+      {
+        "type": "link",
+        "label": "Train",
+        "href": "#",
+        "line": 342
+      },
+      {
+        "type": "link",
+        "label": "Profile",
+        "href": "#",
+        "line": 346
+      },
+      {
+        "type": "button",
+        "label": "Menu",
+        "line": 106
+      },
+      {
+        "type": "button",
+        "label": "Settings",
+        "line": 112
+      },
+      {
+        "type": "button",
+        "label": "Account",
+        "line": 115
+      },
+      {
+        "type": "button",
+        "label": "UPGRADE PRO",
+        "line": 164
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 324
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "Game",
+        "href": "#",
+        "line": 133
+      },
+      {
+        "type": "link",
+        "label": "Statistics",
+        "href": "#",
+        "line": 139
+      },
+      {
+        "type": "link",
+        "label": "history",
+        "href": "#",
+        "line": 145
+      },
+      {
+        "type": "link",
+        "label": "Leaderboards",
+        "href": "#",
+        "line": 151
+      },
+      {
+        "type": "link",
+        "label": "settings",
+        "href": "#",
+        "line": 157
+      },
+      {
+        "type": "link",
+        "label": "Play",
+        "href": "#",
+        "line": 334
+      },
+      {
+        "type": "link",
+        "label": "Rank",
+        "href": "#",
+        "line": 338
+      },
+      {
+        "type": "link",
+        "label": "Train",
+        "href": "#",
+        "line": 342
+      },
+      {
+        "type": "link",
+        "label": "Profile",
+        "href": "#",
+        "line": 346
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "Menu",
+        "line": 106
+      },
+      {
+        "type": "button",
+        "label": "Settings",
+        "line": 112
+      },
+      {
+        "type": "button",
+        "label": "Account",
+        "line": 115
+      },
+      {
+        "type": "button",
+        "label": "UPGRADE PRO",
+        "line": 164
+      },
+      {
+        "type": "button",
+        "label": "close",
+        "line": 324
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 14,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  }
+]
